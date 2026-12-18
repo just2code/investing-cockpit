@@ -1,20 +1,20 @@
 sector,members,ret_1m,ret_3m,ret_6m,rs_3m,above50,above200,near_high,ew_above_50dma,custom,updated,score,strong,stale
-NSE: Healthcare,44,8.0,10.8,21.6,9.9,90.9,84.1,75.0,True,False,2026-12-17,98.4,True,False
-NSE: Textiles,5,5.0,10.8,12.9,9.8,80.0,60.0,60.0,True,False,2026-12-17,93.2,True,False
-NSE: Automobile and Auto Components,40,4.2,6.9,10.0,5.9,75.0,67.5,45.0,True,False,2026-12-17,85.8,True,False
-NSE: Realty,13,1.3,7.8,8.4,6.8,92.3,76.9,46.2,True,False,2026-12-17,83.2,True,False
-NSE: Consumer Services,23,3.7,6.2,12.7,5.2,73.9,69.6,43.5,True,False,2026-12-17,78.4,True,False
-NSE: Information Technology,24,2.9,6.3,7.9,5.3,50.0,54.2,25.0,True,False,2026-12-17,71.8,False,False
-NSE: Fast Moving Consumer Goods,28,1.6,5.1,2.7,4.1,71.4,46.4,28.6,True,False,2026-12-17,66.3,True,False
-NSE: Chemicals,26,2.4,-0.8,-2.6,-1.8,65.4,46.2,26.9,True,False,2026-12-17,59.5,False,False
-NSE: Consumer Durables,16,-1.0,1.2,1.0,0.3,56.2,43.8,18.8,True,False,2026-12-17,57.9,False,False
-NSE: Capital Goods,69,1.6,-3.1,-4.6,-4.1,44.9,34.8,23.2,True,False,2026-12-17,47.4,False,False
-NSE: Oil Gas & Consumable Fuels,18,-2.3,0.1,1.0,-0.9,44.4,44.4,33.3,False,False,2026-12-17,45.8,False,False
-NSE: Financial Services,98,-3.3,-1.3,-1.5,-2.3,50.0,44.9,31.6,True,False,2026-12-17,43.9,False,False
-NSE: Services,13,-3.9,0.6,3.7,-0.4,30.8,61.5,30.8,False,False,2026-12-17,41.6,False,False
-NSE: Media Entertainment & Publication,4,-7.0,5.7,10.6,4.7,25.0,50.0,25.0,False,False,2026-12-17,35.3,False,False
-NSE: Construction,13,-5.4,-6.4,-15.5,-7.4,38.5,30.8,23.1,False,False,2026-12-17,28.9,False,False
-NSE: Power,17,-5.6,-8.3,-16.4,-9.3,29.4,5.9,0.0,False,False,2026-12-17,22.1,False,False
-NSE: Construction Materials,11,-7.2,-3.6,-9.6,-4.6,27.3,27.3,18.2,False,False,2026-12-17,18.4,False,False
-NSE: Metals & Mining,18,-6.6,-9.7,-14.4,-10.6,22.2,5.6,5.6,False,False,2026-12-17,12.1,False,False
-NSE: Telecommunication,11,-6.5,-9.8,-11.7,-10.8,18.2,18.2,9.1,False,False,2026-12-17,10.0,False,False
+NSE: Healthcare,44,9.7,13.0,23.3,11.5,93.2,88.6,84.1,True,False,2026-12-18,100.0,True,False
+NSE: Textiles,5,5.5,9.0,12.3,7.5,80.0,60.0,60.0,True,False,2026-12-18,91.6,True,False
+NSE: Consumer Services,23,5.6,7.3,12.2,5.8,73.9,69.6,43.5,True,False,2026-12-18,85.8,True,False
+NSE: Automobile and Auto Components,40,5.4,6.9,9.8,5.3,77.5,65.0,50.0,True,False,2026-12-18,82.1,True,False
+NSE: Information Technology,24,4.7,8.4,8.8,6.8,50.0,54.2,25.0,True,False,2026-12-18,75.3,False,False
+NSE: Realty,13,0.6,5.7,7.1,4.1,92.3,76.9,46.2,True,False,2026-12-18,73.7,True,False
+NSE: Fast Moving Consumer Goods,28,2.3,4.5,3.4,3.0,71.4,46.4,28.6,True,False,2026-12-18,70.0,True,False
+NSE: Consumer Durables,16,1.1,1.9,-0.5,0.4,56.2,43.8,18.8,True,False,2026-12-18,59.5,False,False
+NSE: Chemicals,26,3.8,-0.3,-1.7,-1.8,61.5,50.0,26.9,True,False,2026-12-18,59.5,False,False
+NSE: Financial Services,98,-1.0,-0.4,-1.4,-2.0,56.1,46.9,35.7,True,False,2026-12-18,46.3,False,False
+NSE: Oil Gas & Consumable Fuels,18,-1.3,0.4,1.4,-1.1,44.4,44.4,33.3,True,False,2026-12-18,44.7,False,False
+NSE: Capital Goods,69,2.2,-2.9,-6.7,-4.4,44.9,37.7,21.7,False,False,2026-12-18,44.2,False,False
+NSE: Services,13,-2.4,0.2,3.0,-1.3,30.8,61.5,38.5,False,False,2026-12-18,39.5,False,False
+NSE: Construction,13,-3.0,-5.2,-15.4,-6.7,46.2,30.8,23.1,False,False,2026-12-18,32.1,False,False
+NSE: Media Entertainment & Publication,4,-8.3,4.3,9.2,2.7,25.0,50.0,25.0,False,False,2026-12-18,30.0,False,False
+NSE: Power,17,-4.1,-7.7,-15.7,-9.2,29.4,5.9,0.0,False,False,2026-12-18,20.5,False,False
+NSE: Construction Materials,11,-6.5,-3.9,-10.4,-5.5,27.3,27.3,18.2,False,False,2026-12-18,20.0,False,False
+NSE: Metals & Mining,18,-3.9,-9.1,-14.3,-10.6,27.8,5.6,5.6,False,False,2026-12-18,18.4,False,False
+NSE: Telecommunication,11,-7.5,-9.6,-13.2,-11.1,9.1,27.3,9.1,False,False,2026-12-18,6.8,False,False
