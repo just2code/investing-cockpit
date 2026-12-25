@@ -1,15 +1,15 @@
 sector,symbol,close,ret_1m,ret_3m,trend,days_in_trend,trail_stop,risk_pct,from_52w_high,vol_ratio,sector_ret_3m,rs_sector_3m,name
-NSE: Financial Services,360ONE,1233.7,5.88,15.75,Long,34,1177.37,4.57,-3.99,0.89,-4.1,19.8,360 ONE WAM Ltd.
+NSE: Financial Services,360ONE,1233.7,5.88,15.75,Long,34,1177.37,4.57,-3.99,0.89,-4.0,19.8,360 ONE WAM Ltd.
 NSE: Capital Goods,ABB,7570.0,7.7,6.31,Long,28,7070.04,6.6,-1.82,0.83,-8.7,15.0,ABB India Ltd.
 NSE: Construction Materials,ACC,1048.8,-16.91,-15.3,Short,10,1124.65,-7.23,-40.82,1.04,-8.9,-6.4,ACC Ltd.
 NSE: Power,ACMESOLAR,404.9,-2.83,-11.72,Long,18,389.15,3.89,-11.72,1.01,-10.6,-1.1,ACME Solar Holdings Ltd.
 NSE: Capital Goods,AIAENG,3117.5,-7.97,-20.54,Short,91,3337.87,-7.07,-38.42,1.04,-8.7,-11.8,AIA Engineering Ltd.
 NSE: Capital Goods,APLAPOLLO,1600.0,8.4,-27.11,Short,22,1756.1,-9.76,-29.58,1.33,-8.7,-18.4,APL Apollo Tubes Ltd.
-NSE: Financial Services,AUBANK,952.0,-5.37,-8.14,Long,29,911.35,4.27,-15.65,0.91,-4.1,-4.0,AU Small Finance Bank Ltd.
+NSE: Financial Services,AUBANK,952.0,-5.37,-8.14,Long,29,911.35,4.27,-15.65,0.91,-4.0,-4.1,AU Small Finance Bank Ltd.
 NSE: Fast Moving Consumer Goods,AWL,152.83,-7.85,-16.53,Short,42,164.13,-7.39,-37.26,0.72,1.3,-17.8,AWL Agri Business Ltd.
-NSE: Financial Services,AADHARHFC,402.75,-5.24,-12.03,Short,105,424.5,-5.4,-27.63,0.8,-4.1,-7.9,Aadhar Housing Finance Ltd.
+NSE: Financial Services,AADHARHFC,402.75,-5.24,-12.03,Short,105,424.5,-5.4,-27.63,0.8,-4.0,-8.0,Aadhar Housing Finance Ltd.
 NSE: Chemicals,AARTIIND,457.0,5.02,-7.86,Short,73,479.54,-4.93,-15.69,0.74,-4.7,-3.2,Aarti Industries Ltd.
-NSE: Financial Services,AAVAS,1114.8,3.11,-15.1,Short,105,1146.85,-2.88,-26.94,0.89,-4.1,-11.0,Aavas Financiers Ltd.
+NSE: Financial Services,AAVAS,1114.8,3.11,-15.1,Short,105,1146.85,-2.88,-26.94,0.89,-4.0,-11.1,Aavas Financiers Ltd.
 NSE: Healthcare,ABBOTINDIA,26900.0,0.5,-1.19,Long,34,25773.04,4.19,-5.51,0.8,9.1,-10.3,Abbott India Ltd.
 NSE: Capital Goods,ACE,1323.2,11.16,6.55,Long,32,1249.47,5.57,-4.18,0.94,-8.7,15.2,Action Construction Equipment Ltd.
 NSE: Healthcare,ACUTAAS,4540.0,13.7,41.27,Long,40,4092.67,9.85,0.0,0.71,9.1,32.2,Acutaas Chemicals Ltd.
@@ -19,9 +19,9 @@ NSE: Power,ADANIGREEN,1072.2,-21.42,-17.78,Short,18,1170.69,-9.19,-33.18,1.45,-1
 NSE: Services,ADANIPORTS,1797.3,-6.7,0.13,Short,0,1929.12,-7.33,-7.48,1.04,-2.9,3.0,Adani Ports and Special Economic Zone Ltd.
 NSE: Power,ADANIPOWER,191.0,-7.28,-7.71,Short,12,201.82,-5.66,-23.27,1.35,-10.6,2.9,Adani Power Ltd.
 NSE: Oil Gas & Consumable Fuels,ATGL,490.85,-10.23,-21.62,Short,8,531.7,-8.32,-39.27,1.12,-0.8,-20.8,Adani Total Gas Ltd.
-NSE: Financial Services,ABCAPITAL,401.85,-4.77,1.22,Long,36,386.83,3.74,-5.92,0.93,-4.1,5.3,Aditya Birla Capital Ltd.
+NSE: Financial Services,ABCAPITAL,401.85,-4.77,1.22,Long,36,386.83,3.74,-5.92,0.93,-4.0,5.2,Aditya Birla Capital Ltd.
 NSE: Realty,ABREL,1264.1,-1.47,5.25,Long,29,1162.34,8.05,-27.49,0.59,0.5,4.8,Aditya Birla Real Estate Ltd.
-NSE: Financial Services,ABSLAMC,879.05,-8.31,-14.41,Short,12,946.33,-7.65,-24.85,0.74,-4.1,-10.3,Aditya Birla Sun Life AMC Ltd.
+NSE: Financial Services,ABSLAMC,879.05,-8.31,-14.41,Short,12,946.33,-7.65,-24.85,0.74,-4.0,-10.4,Aditya Birla Sun Life AMC Ltd.
 NSE: Capital Goods,CPPLUS,4393.8,4.5,20.39,Long,55,4044.64,7.95,-2.97,0.74,-8.7,29.1,Aditya Infotech Ltd.
 NSE: Oil Gas & Consumable Fuels,AEGISLOG,1576.6,32.67,10.68,Long,15,1388.01,11.96,0.0,0.74,-0.8,11.5,Aegis Logistics Ltd.
 NSE: Oil Gas & Consumable Fuels,AEGISVOPAK,318.9,14.66,5.81,Long,30,290.41,8.93,-0.34,1.17,-0.8,6.6,Aegis Vopak Terminals Ltd.
@@ -34,15 +34,15 @@ NSE: Fast Moving Consumer Goods,ABDL,848.1,5.07,30.9,Short,3,881.92,-3.99,-5.57,
 NSE: Automobile and Auto Components,ARE&M,697.95,-5.28,-11.49,Short,2,735.42,-5.37,-27.64,0.64,3.6,-15.1,Amara Raja Energy & Mobility Ltd.
 NSE: Consumer Durables,AMBER,6342.0,-8.62,-9.4,Long,33,6320.66,0.34,-28.28,0.6,-2.0,-7.4,Amber Enterprises India Ltd.
 NSE: Construction Materials,AMBUJACEM,327.9,-16.35,-15.25,Short,10,351.44,-7.18,-42.32,0.76,-8.9,-6.4,Ambuja Cements Ltd.
-NSE: Financial Services,ANANDRATHI,2480.0,4.2,14.03,Long,42,2407.3,2.93,-2.36,0.96,-4.1,18.1,Anand Rathi Wealth Ltd.
+NSE: Financial Services,ANANDRATHI,2480.0,4.2,14.03,Long,42,2407.3,2.93,-2.36,0.96,-4.0,18.0,Anand Rathi Wealth Ltd.
 NSE: Realty,ANANTRAJ,411.55,-7.38,-32.54,Short,67,445.2,-8.18,-35.52,0.82,0.5,-33.0,Anant Raj Ltd.
-NSE: Financial Services,ANGELONE,375.65,7.59,27.91,Long,33,359.97,4.17,-7.48,1.05,-4.1,32.0,Angel One Ltd.
+NSE: Financial Services,ANGELONE,375.65,7.59,27.91,Long,33,359.97,4.17,-7.48,1.05,-4.0,31.9,Angel One Ltd.
 NSE: Healthcare,ANTHEM,1068.2,10.33,19.79,Long,34,971.65,9.04,-3.03,1.56,9.1,10.7,Anthem Biosciences Ltd.
 NSE: Chemicals,ANURAS,1331.3,1.12,11.14,Short,2,1444.49,-8.5,-7.59,0.99,-4.7,15.8,Anupam Rasayan India Ltd.
 NSE: Capital Goods,APARINDS,14960.0,4.98,-17.95,Long,4,14085.4,5.85,-21.03,1.11,-8.7,-9.2,Apar Industries Ltd.
 NSE: Healthcare,APOLLOHOSP,9457.5,1.69,7.04,Long,37,9103.96,3.74,-1.77,0.75,9.1,-2.1,Apollo Hospitals Enterprise Ltd.
 NSE: Automobile and Auto Components,APOLLOTYRE,440.5,0.72,9.43,Long,33,420.43,4.56,-15.5,1.11,3.6,5.8,Apollo Tyres Ltd.
-NSE: Financial Services,APTUS,165.1,-12.26,-31.02,Short,104,171.13,-3.65,-45.58,0.66,-4.1,-26.9,Aptus Value Housing Finance India Ltd.
+NSE: Financial Services,APTUS,165.1,-12.26,-31.02,Short,104,171.13,-3.65,-45.58,0.66,-4.0,-27.0,Aptus Value Housing Finance India Ltd.
 NSE: Automobile and Auto Components,ASAHIINDIA,1143.0,-4.38,18.43,Long,35,1122.73,1.77,-7.8,0.63,3.6,14.8,Asahi India Glass Ltd.
 NSE: Capital Goods,ASHOKLEY,140.51,-11.07,-12.06,Short,20,151.83,-8.06,-32.16,1.03,-8.7,-3.4,Ashok Leyland Ltd.
 NSE: Consumer Durables,ASIANPAINT,2470.0,-5.77,1.12,Long,35,2458.68,0.46,-13.78,0.89,-2.0,3.1,Asian Paints Ltd.
@@ -51,25 +51,25 @@ NSE: Capital Goods,ASTRAL,1132.0,-9.16,-17.97,Short,41,1232.71,-8.9,-35.0,0.85,-
 NSE: Automobile and Auto Components,ATHERENERG,2160.6,15.42,39.95,Long,40,1964.66,9.07,-2.01,0.64,3.6,36.4,Ather Energy Ltd.
 NSE: Chemicals,ATUL,4840.0,-4.86,-21.64,Short,78,5183.63,-7.1,-31.57,0.87,-4.7,-16.9,Atul Ltd.
 NSE: Healthcare,AUROPHARMA,1928.5,4.64,13.87,Long,33,1820.9,5.58,-1.71,0.99,9.1,4.8,Aurobindo Pharma Ltd.
-NSE: Financial Services,AIIL,496.9,-10.18,-9.14,Short,8,552.98,-11.29,-25.6,0.69,-4.1,-5.0,Authum Investment & Infrastructure Ltd.
+NSE: Financial Services,AIIL,496.9,-10.18,-9.14,Short,8,552.98,-11.29,-25.6,0.69,-4.0,-5.1,Authum Investment & Infrastructure Ltd.
 NSE: Fast Moving Consumer Goods,AVANTIFEED,793.6,13.78,5.37,Long,29,738.73,6.91,-46.61,1.77,1.3,4.1,Avanti Feeds Ltd.
 NSE: Consumer Services,DMART,3430.0,-4.51,-9.19,Long,34,3358.48,2.09,-25.89,0.8,0.6,-9.8,Avenue Supermarts Ltd.
-NSE: Financial Services,AXISBANK,1393.3,-1.75,12.12,Long,47,1368.14,1.81,-5.06,0.84,-4.1,16.2,Axis Bank Ltd.
+NSE: Financial Services,AXISBANK,1393.3,-1.75,12.12,Long,47,1368.14,1.81,-5.06,0.84,-4.0,16.1,Axis Bank Ltd.
 NSE: Capital Goods,AZAD,2784.8,18.22,0.31,Long,11,2580.19,7.35,-9.07,0.87,-8.7,9.0,Azad Engineering Ltd.
 NSE: Capital Goods,BEML,2383.5,16.77,13.67,Long,35,2211.58,7.21,-3.4,1.77,-8.7,22.4,BEML Ltd.
 NSE: Consumer Services,BLS,276.47,28.47,20.88,Long,11,254.73,7.86,-14.79,2.04,0.6,20.3,BLS International Services Ltd.
-NSE: Financial Services,BSE,4251.0,12.6,31.41,Long,47,3916.27,7.87,-3.2,0.99,-4.1,35.5,BSE Ltd.
+NSE: Financial Services,BSE,4251.0,12.6,31.41,Long,47,3916.27,7.87,-3.2,0.99,-4.0,35.4,BSE Ltd.
 NSE: Automobile and Auto Components,BAJAJ-AUTO,10385.0,-4.44,-8.61,Short,17,10908.47,-5.04,-15.99,1.07,3.6,-12.2,Bajaj Auto Ltd.
-NSE: Financial Services,BAJFINANCE,1075.0,-4.98,6.56,Long,34,1029.52,4.23,-7.23,0.76,-4.1,10.7,Bajaj Finance Ltd.
-NSE: Financial Services,BAJAJFINSV,1823.7,-5.26,0.02,Short,14,1922.59,-5.42,-13.36,0.87,-4.1,4.1,Bajaj Finserv Ltd.
-NSE: Financial Services,BAJAJHLDNG,11376.0,-0.44,1.71,Short,0,12626.12,-10.99,-10.06,1.32,-4.1,5.8,Bajaj Holdings & Investment Ltd.
-NSE: Financial Services,BAJAJHFL,78.02,-2.68,-6.14,Short,106,80.78,-3.53,-19.94,0.88,-4.1,-2.0,Bajaj Housing Finance Ltd.
+NSE: Financial Services,BAJFINANCE,1075.0,-4.98,6.56,Long,34,1029.52,4.23,-7.23,0.76,-4.0,10.6,Bajaj Finance Ltd.
+NSE: Financial Services,BAJAJFINSV,1823.7,-5.26,0.02,Short,14,1922.59,-5.42,-13.36,0.87,-4.0,4.0,Bajaj Finserv Ltd.
+NSE: Financial Services,BAJAJHLDNG,11376.0,-0.44,1.71,Short,0,12626.12,-10.99,-10.06,1.32,-4.0,5.7,Bajaj Holdings & Investment Ltd.
+NSE: Financial Services,BAJAJHFL,78.02,-2.68,-6.14,Short,106,80.78,-3.53,-19.94,0.88,-4.0,-2.1,Bajaj Housing Finance Ltd.
 NSE: Automobile and Auto Components,BALKRISIND,2267.3,-3.81,2.45,Long,35,2219.09,2.13,-16.1,0.74,3.6,-1.2,Balkrishna Industries Ltd.
 NSE: Fast Moving Consumer Goods,BALRAMCHIN,646.9,5.74,-1.54,Long,34,626.23,3.2,-15.15,1.04,1.3,-2.8,Balrampur Chini Mills Ltd.
-NSE: Financial Services,BANDHANBNK,152.8,-11.0,-17.27,Short,14,164.32,-7.54,-28.89,0.78,-4.1,-13.2,Bandhan Bank Ltd.
-NSE: Financial Services,BANKBARODA,294.5,6.54,25.67,Long,38,274.31,6.86,-6.3,0.97,-4.1,29.8,Bank of Baroda
-NSE: Financial Services,BANKINDIA,162.2,1.44,18.39,Short,3,181.12,-11.67,-10.67,1.16,-4.1,22.5,Bank of India
-NSE: Financial Services,MAHABANK,88.49,-10.35,7.39,Short,6,99.55,-12.5,-17.42,1.42,-4.1,11.5,Bank of Maharashtra
+NSE: Financial Services,BANDHANBNK,152.8,-11.0,-17.27,Short,14,164.32,-7.54,-28.89,0.78,-4.0,-13.3,Bandhan Bank Ltd.
+NSE: Financial Services,BANKBARODA,294.5,6.54,25.67,Long,38,274.31,6.86,-6.3,0.97,-4.0,29.7,Bank of Baroda
+NSE: Financial Services,BANKINDIA,162.2,1.44,18.39,Short,3,181.12,-11.67,-10.67,1.16,-4.0,22.4,Bank of India
+NSE: Financial Services,MAHABANK,88.49,-10.35,7.39,Short,6,99.55,-12.5,-17.42,1.42,-4.0,11.4,Bank of Maharashtra
 NSE: Consumer Durables,BATAINDIA,583.05,-7.67,-7.71,Short,2,616.81,-5.79,-36.17,0.74,-2.0,-5.7,Bata India Ltd.
 NSE: Automobile and Auto Components,BELRISE,294.64,21.91,20.39,Long,27,252.96,14.15,0.0,1.55,3.6,16.8,Belrise Industries Ltd.
 NSE: Consumer Durables,BERGEPAINT,425.2,-7.76,-6.05,Short,25,469.09,-10.32,-24.04,1.6,-2.0,-4.0,Berger Paints India Ltd.
@@ -81,7 +81,7 @@ NSE: Capital Goods,BHEL,451.6,9.21,6.06,Long,17,419.92,7.01,-2.67,0.79,-8.7,14.8
 NSE: Oil Gas & Consumable Fuels,BPCL,291.8,-5.86,-6.95,Short,16,313.27,-7.36,-24.85,1.01,-0.8,-6.2,Bharat Petroleum Corporation Ltd.
 NSE: Telecommunication,BHARTIARTL,1940.0,-8.38,6.76,Short,10,2086.31,-7.54,-10.26,0.79,-11.3,18.1,Bharti Airtel Ltd.
 NSE: Telecommunication,BHARTIHEXA,1461.3,-7.4,-4.76,Short,20,1593.88,-9.07,-19.78,0.9,-11.3,6.5,Bharti Hexacom Ltd.
-NSE: Financial Services,GROWW,239.82,10.27,26.77,Long,47,221.56,7.61,-2.56,0.81,-4.1,30.9,Billionbrains Garage Ventures Ltd.
+NSE: Financial Services,GROWW,239.82,10.27,26.77,Long,47,221.56,7.61,-2.56,0.81,-4.0,30.8,Billionbrains Garage Ventures Ltd.
 NSE: Healthcare,BIOCON,418.9,14.66,7.41,Long,38,401.75,4.09,-4.95,1.29,9.1,-1.7,Biocon Ltd.
 NSE: Information Technology,BSOFT,265.25,-11.36,-4.76,Short,14,294.52,-11.04,-41.63,0.57,5.8,-10.6,Birlasoft Ltd.
 NSE: Information Technology,BBOX,1021.9,19.2,26.15,Long,24,947.38,7.29,-9.25,1.66,5.8,20.3,Black Box Ltd.
@@ -90,42 +90,43 @@ NSE: Automobile and Auto Components,BOSCHLTD,2900.0,18.05,20.11,Long,39,2717.24,
 NSE: Consumer Services,FIRSTCRY,171.86,4.07,-1.84,Short,135,175.78,-2.28,-42.62,0.51,0.6,-2.4,Brainbees Solutions Ltd.
 NSE: Realty,BRIGADE,543.45,-7.84,-11.86,Short,0,614.46,-13.07,-23.7,0.64,0.5,-12.4,Brigade Enterprises Ltd.
 NSE: Fast Moving Consumer Goods,BRITANNIA,4691.6,-7.58,-4.6,Short,0,5017.36,-6.94,-22.88,1.06,1.3,-5.9,Britannia Industries Ltd.
-NSE: Realty,BIRET,316.72,-0.92,-4.87,Long,33,308.94,2.46,-9.65,1.03,0.5,-5.4,Brookfield India Real Estate Trust
+NSE: Realty,BIRET,317.48,-0.69,-4.64,Long,33,308.94,2.69,-9.43,1.07,0.5,-5.1,Brookfield India Real Estate Trust
 NSE: Fast Moving Consumer Goods,CCL,931.9,-0.67,-11.25,Short,45,998.44,-7.14,-24.01,0.83,1.3,-12.6,CCL Products (I) Ltd.
 NSE: Power,CESC,127.26,1.1,-10.71,Long,4,122.04,4.11,-33.59,1.06,-10.6,-0.1,CESC Ltd.
 NSE: Capital Goods,CGPOWER,777.9,-0.13,-13.19,Short,67,848.27,-9.05,-20.34,0.83,-8.7,-4.5,CG Power and Industrial Solutions Ltd.
 NSE: Automobile and Auto Components,CIEINDIA,383.6,3.45,-1.79,Long,29,370.71,3.36,-21.75,1.15,3.6,-5.4,CIE Automotive India Ltd.
-NSE: Financial Services,CRISIL,3858.7,-3.36,-15.07,Short,25,4100.01,-6.25,-19.81,1.36,-4.1,-11.0,CRISIL Ltd.
-NSE: Financial Services,CANBK,123.74,-7.28,0.68,Short,6,134.36,-8.58,-19.57,0.93,-4.1,4.8,Canara Bank
-NSE: Financial Services,CANHLIFE,120.38,-9.46,-21.53,Long,28,118.71,1.39,-23.44,0.99,-4.1,-17.4,Canara HSBC Life Insurance Company Ltd.
+NSE: Financial Services,CRISIL,3858.7,-3.36,-15.07,Short,25,4100.01,-6.25,-19.81,1.36,-4.0,-11.1,CRISIL Ltd.
+NSE: Financial Services,CANFINHOME,755.85,-1.91,-0.49,Long,30,729.84,3.44,-19.73,0.79,-4.0,3.5,Can Fin Homes Ltd.
+NSE: Financial Services,CANBK,123.74,-7.28,0.68,Short,6,134.36,-8.58,-19.57,0.93,-4.0,4.7,Canara Bank
+NSE: Financial Services,CANHLIFE,120.38,-9.46,-21.53,Long,28,118.71,1.39,-23.44,0.99,-4.0,-17.5,Canara HSBC Life Insurance Company Ltd.
 NSE: Healthcare,CAPLIPOINT,1964.0,-3.0,-29.28,Short,26,2153.51,-9.65,-31.51,0.71,9.1,-38.4,Caplin Point Laboratories Ltd.
-NSE: Financial Services,CGCL,216.1,-8.88,-19.08,Short,2,255.93,-18.43,-22.79,1.38,-4.1,-15.0,Capri Global Capital Ltd.
+NSE: Financial Services,CGCL,216.1,-8.88,-19.08,Short,2,255.93,-18.43,-22.79,1.38,-4.0,-15.1,Capri Global Capital Ltd.
 NSE: Capital Goods,CARBORUNIV,1014.2,3.78,-16.27,Long,8,981.68,3.21,-21.77,1.64,-8.7,-7.6,Carborundum Universal Ltd.
 NSE: Consumer Services,CARTRADE,2338.3,-6.97,-19.59,Short,39,2698.89,-15.42,-26.73,0.63,0.6,-20.2,Cartrade Tech Ltd.
 NSE: Oil Gas & Consumable Fuels,CASTROLIND,189.41,-0.45,-3.17,Short,40,195.76,-3.35,-6.08,0.51,-0.8,-2.4,Castrol India Ltd.
 NSE: Automobile and Auto Components,CEATLTD,3527.9,-1.44,3.72,Short,2,3729.82,-5.72,-12.34,0.79,3.6,0.1,Ceat Ltd.
 NSE: Construction,CEMPRO,1385.8,-2.04,5.04,Long,3,1243.5,10.27,-15.48,0.58,-7.7,12.7,Cemindia Projects Ltd.
-NSE: Financial Services,CENTRALBK,31.87,-4.32,1.59,Short,2,35.19,-10.42,-19.9,1.26,-4.1,5.7,Central Bank of India
-NSE: Financial Services,CDSL,1368.0,-3.18,1.48,Long,35,1359.09,0.65,-9.1,1.09,-4.1,5.6,Central Depository Services (India) Ltd.
+NSE: Financial Services,CENTRALBK,31.87,-4.32,1.59,Short,2,35.19,-10.42,-19.9,1.26,-4.0,5.6,Central Bank of India
+NSE: Financial Services,CDSL,1368.0,-3.18,1.48,Long,35,1359.09,0.65,-9.1,1.09,-4.0,5.5,Central Depository Services (India) Ltd.
 NSE: Chemicals,CHAMBLFERT,335.35,-8.42,-18.83,Short,12,357.85,-6.71,-29.74,1.14,-4.7,-14.1,Chambal Fertilizers & Chemicals Ltd.
 NSE: Oil Gas & Consumable Fuels,CHENNPETRO,1159.4,-15.16,-15.31,Short,18,1278.0,-10.23,-27.52,0.51,-0.8,-14.5,Chennai Petroleum Corporation Ltd.
-NSE: Financial Services,CHOICEIN,366.15,-2.14,-3.76,Short,1,403.34,-10.16,-13.88,1.3,-4.1,0.3,Choice International Ltd.
-NSE: Financial Services,CHOLAHLDNG,1351.4,1.01,-7.41,Long,36,1297.34,4.0,-29.77,0.65,-4.1,-3.3,Cholamandalam Financial Holdings Ltd.
-NSE: Financial Services,CHOLAFIN,1743.1,-6.69,-0.91,Short,13,1846.28,-5.92,-10.15,0.84,-4.1,3.2,Cholamandalam Investment and Finance Company Ltd.
+NSE: Financial Services,CHOICEIN,366.15,-2.14,-3.76,Short,1,403.34,-10.16,-13.88,1.3,-4.0,0.2,Choice International Ltd.
+NSE: Financial Services,CHOLAHLDNG,1351.4,1.01,-7.41,Long,36,1297.34,4.0,-29.77,0.65,-4.0,-3.4,Cholamandalam Financial Holdings Ltd.
+NSE: Financial Services,CHOLAFIN,1743.1,-6.69,-0.91,Short,13,1846.28,-5.92,-10.15,0.84,-4.0,3.1,Cholamandalam Investment and Finance Company Ltd.
 NSE: Healthcare,CIPLA,1536.6,7.21,11.02,Long,35,1451.23,5.56,-3.33,1.18,9.1,1.9,Cipla Ltd.
-NSE: Financial Services,CUB,196.85,-20.3,-13.36,Short,14,222.9,-13.23,-20.88,1.47,-4.1,-9.3,City Union Bank Ltd.
+NSE: Financial Services,CUB,196.85,-20.3,-13.36,Short,14,222.9,-13.23,-20.88,1.47,-4.0,-9.4,City Union Bank Ltd.
 NSE: Chemicals,CLEAN,626.0,-9.46,-24.87,Short,59,666.85,-6.53,-30.47,1.37,-4.7,-20.2,Clean Science and Technology Ltd.
 NSE: Oil Gas & Consumable Fuels,COALINDIA,383.0,-0.52,-8.21,Short,50,399.39,-4.28,-16.3,0.9,-0.8,-7.4,Coal India Ltd.
 NSE: Capital Goods,COCHINSHIP,1065.0,-1.57,-23.12,Short,22,1158.74,-8.8,-41.1,0.8,-8.7,-14.4,Cochin Shipyard Ltd.
 NSE: Information Technology,COFORGE,2180.0,5.83,20.91,Long,47,2110.54,3.19,-6.44,1.14,5.8,15.1,Coforge Ltd.
 NSE: Healthcare,COHANCE,601.15,22.8,32.78,Long,175,526.67,12.39,0.0,1.51,9.1,23.7,Cohance Lifesciences Ltd.
 NSE: Fast Moving Consumer Goods,COLPAL,1598.2,-12.43,-13.18,Short,2,1735.82,-8.61,-28.47,0.79,1.3,-14.5,Colgate Palmolive (India) Ltd.
-NSE: Financial Services,CAMS,720.5,0.42,2.79,Long,33,684.99,4.93,-12.74,0.84,-4.1,6.9,Computer Age Management Services Ltd.
+NSE: Financial Services,CAMS,720.5,0.42,2.79,Long,33,684.99,4.93,-12.74,0.84,-4.0,6.8,Computer Age Management Services Ltd.
 NSE: Healthcare,CONCORDBIO,562.9,2.55,-26.53,Short,74,609.39,-8.26,-29.08,1.13,9.1,-35.6,Concord Biotech Ltd.
 NSE: Services,CONCOR,400.0,-6.06,-13.98,Short,16,427.51,-6.88,-24.57,1.21,-2.9,-11.1,Container Corporation of India Ltd.
 NSE: Chemicals,COROMANDEL,2072.2,6.81,6.55,Long,33,1893.73,8.61,-13.53,1.09,-4.7,11.2,Coromandel International Ltd.
 NSE: Automobile and Auto Components,CRAFTSMAN,13258.0,12.65,25.05,Long,45,12015.59,9.37,-2.56,0.9,3.6,21.4,Craftsman Automation Ltd.
-NSE: Financial Services,CREDITACC,866.2,-15.06,-36.21,Short,83,975.44,-12.61,-46.33,0.92,-4.1,-32.1,CreditAccess Grameen Ltd.
+NSE: Financial Services,CREDITACC,866.2,-15.06,-36.21,Short,83,975.44,-12.61,-46.33,0.92,-4.0,-32.2,CreditAccess Grameen Ltd.
 NSE: Consumer Durables,CROMPTON,216.0,-1.59,-2.7,Long,4,196.21,9.16,-27.6,1.42,-2.0,-0.7,Crompton Greaves Consumer Electricals Ltd.
 NSE: Capital Goods,CUMMINSIND,4219.7,3.75,-14.97,Short,33,4515.99,-7.02,-29.41,0.67,-8.7,-6.3,Cummins India Ltd.
 NSE: Fast Moving Consumer Goods,CUPID,405.35,10.65,56.99,Short,2,466.43,-15.07,-13.77,1.12,1.3,55.7,Cupid Ltd.
@@ -145,7 +146,7 @@ NSE: Healthcare,LALPATHLAB,1941.2,-4.29,1.9,Long,173,1873.13,3.51,-5.12,1.14,9.1
 NSE: Healthcare,DRREDDY,1329.5,-4.9,9.79,Short,3,1425.78,-7.24,-8.11,1.21,9.1,0.7,Dr. Reddy's Laboratories Ltd.
 NSE: Fast Moving Consumer Goods,EIDPARRY,620.95,-4.41,-10.73,Short,1,659.08,-6.14,-41.9,0.81,1.3,-12.0,E.I.D. Parry (India) Ltd.
 NSE: Consumer Services,EIHOTEL,347.7,2.19,14.41,Long,65,335.27,3.58,-7.28,1.17,0.6,13.8,EIH Ltd.
-NSE: Realty,EMBASSY,427.95,2.96,-1.27,Long,11,413.46,3.39,-3.81,1.06,0.5,-1.8,EMBASSY OFFICE PARKS REIT
+NSE: Realty,EMBASSY,426.69,2.66,-1.56,Long,11,413.46,3.1,-4.09,1.07,0.5,-2.1,EMBASSY OFFICE PARKS REIT
 NSE: Automobile and Auto Components,EICHERMOT,8335.0,-0.01,12.23,Long,46,7925.48,4.91,-1.48,0.87,3.6,8.6,Eicher Motors Ltd.
 NSE: Capital Goods,ELECON,409.4,-6.87,-2.55,Short,0,457.35,-11.71,-26.95,0.53,-8.7,6.1,Elecon Engineering Co. Ltd.
 NSE: Capital Goods,ELGIEQUIP,536.75,-2.31,-11.86,Short,0,586.38,-9.25,-16.45,0.69,-8.7,-3.2,Elgi Equipments Ltd.
@@ -158,11 +159,11 @@ NSE: Capital Goods,ESCORTS,2409.3,-1.14,-13.76,Short,7,2580.36,-7.1,-38.19,1.19,
 NSE: Consumer Services,ETERNAL,407.15,9.54,19.05,Long,37,380.95,6.44,-1.26,0.91,0.6,18.4,Eternal Ltd.
 NSE: Automobile and Auto Components,EXIDEIND,409.75,3.5,-4.64,Long,31,372.81,9.02,-16.49,0.61,3.6,-8.2,Exide Industries Ltd.
 NSE: Consumer Services,NYKAA,375.75,4.96,12.65,Long,38,352.43,6.21,-2.4,1.0,0.6,12.0,FSN E-Commerce Ventures Ltd.
-NSE: Financial Services,FEDERALBNK,341.1,-4.24,4.31,Short,3,361.88,-6.09,-9.67,0.93,-4.1,8.4,Federal Bank Ltd.
+NSE: Financial Services,FEDERALBNK,341.1,-4.24,4.31,Short,3,361.88,-6.09,-9.67,0.93,-4.0,8.3,Federal Bank Ltd.
 NSE: Chemicals,FACT,803.45,8.01,0.63,Long,34,742.55,7.58,-19.48,0.71,-4.7,5.3,Fertilisers and Chemicals Travancore Ltd.
 NSE: Capital Goods,FINCABLES,1000.7,-13.56,-31.84,Short,45,1139.25,-13.84,-32.54,0.68,-8.7,-23.1,Finolex Cables Ltd.
 NSE: Services,FSL,292.9,1.38,8.68,Long,68,276.34,5.65,-15.99,0.56,-2.9,11.6,Firstsource Solutions Ltd.
-NSE: Financial Services,FIVESTAR,349.15,-17.76,-33.48,Short,17,384.38,-10.09,-40.61,1.27,-4.1,-29.4,Five-Star Business Finance Ltd.
+NSE: Financial Services,FIVESTAR,349.15,-17.76,-33.48,Short,17,384.38,-10.09,-40.61,1.27,-4.0,-29.5,Five-Star Business Finance Ltd.
 NSE: Automobile and Auto Components,FORCEMOT,26525.0,30.08,53.55,Long,34,23960.91,9.67,-0.73,1.38,3.6,49.9,Force Motors Ltd.
 NSE: Healthcare,FORTIS,907.6,9.88,1.23,Long,35,838.78,7.58,-8.26,1.16,9.1,-7.9,Fortis Healthcare Ltd.
 NSE: Information Technology,FRACTAL,821.45,3.65,7.89,Long,44,777.42,5.36,-25.43,0.32,5.8,2.1,Fractal Analytics Ltd.
@@ -172,7 +173,7 @@ NSE: Services,GMRAIRPORT,92.33,-10.05,-6.12,Short,9,98.67,-6.87,-19.7,1.57,-2.9,
 NSE: Automobile and Auto Components,GABRIEL,1413.1,-5.91,-3.82,Long,63,1355.27,4.09,-13.9,0.51,3.6,-7.4,Gabriel India Ltd.
 NSE: Capital Goods,GALLANTT,526.0,-4.46,-3.26,Long,50,513.33,2.41,-43.06,0.07,-8.7,5.4,Gallantt Ispat Ltd.
 NSE: Capital Goods,GRSE,2156.0,5.18,-10.16,Long,35,2055.37,4.67,-30.11,0.79,-8.7,-1.5,Garden Reach Shipbuilders & Engineers Ltd.
-NSE: Financial Services,GICRE,319.5,-5.25,-6.36,Long,33,317.4,0.66,-18.93,0.74,-4.1,-2.3,General Insurance Corporation of India
+NSE: Financial Services,GICRE,319.5,-5.25,-6.36,Long,33,317.4,0.66,-18.93,0.74,-4.0,-2.4,General Insurance Corporation of India
 NSE: Fast Moving Consumer Goods,GILLETTE,7347.5,1.89,4.83,Long,34,7151.01,2.67,-15.84,0.87,1.3,3.5,Gillette India Ltd.
 NSE: Healthcare,GLAND,3362.1,0.41,15.27,Long,171,3221.66,4.18,-4.13,0.77,9.1,6.2,Gland Pharma Ltd.
 NSE: Healthcare,GLAXO,2749.3,1.3,-4.33,Long,31,2717.18,1.17,-11.5,0.97,9.1,-13.4,Glaxosmithkline Pharmaceuticals Ltd.
@@ -191,10 +192,10 @@ NSE: Chemicals,FLUOROCHEM,5549.2,17.27,23.67,Long,33,5085.4,8.36,-2.09,1.24,-4.7
 NSE: Metals & Mining,GMDCLTD,461.85,1.47,-16.66,Short,8,462.48,-0.14,-37.09,1.28,-11.8,-4.9,Gujarat Mineral Development Corporation Ltd.
 NSE: Capital Goods,HBLENGINE,726.15,-4.09,-5.34,Short,18,767.45,-5.69,-24.8,0.35,-8.7,3.4,HBL Engineering Ltd.
 NSE: Information Technology,HCLTECH,1394.0,1.01,10.71,Short,0,1546.46,-10.94,-16.28,0.87,5.8,4.9,HCL Technologies Ltd.
-NSE: Financial Services,HDBFS,495.6,-11.16,-26.24,Short,16,533.15,-7.58,-35.44,0.56,-4.1,-22.1,HDB Financial Services Ltd.
-NSE: Financial Services,HDFCAMC,2620.0,-1.92,7.82,Long,35,2524.69,3.64,-6.51,0.86,-4.1,11.9,HDFC Asset Management Company Ltd.
-NSE: Financial Services,HDFCBANK,859.8,1.61,16.41,Long,35,827.44,3.76,-12.74,0.75,-4.1,20.5,HDFC Bank Ltd.
-NSE: Financial Services,HDFCLIFE,583.15,-3.02,4.28,Long,32,563.67,3.34,-24.76,0.85,-4.1,8.4,HDFC Life Insurance Company Ltd.
+NSE: Financial Services,HDBFS,495.6,-11.16,-26.24,Short,16,533.15,-7.58,-35.44,0.56,-4.0,-22.2,HDB Financial Services Ltd.
+NSE: Financial Services,HDFCAMC,2620.0,-1.92,7.82,Long,35,2524.69,3.64,-6.51,0.86,-4.0,11.8,HDFC Asset Management Company Ltd.
+NSE: Financial Services,HDFCBANK,859.8,1.61,16.41,Long,35,827.44,3.76,-12.74,0.75,-4.0,20.4,HDFC Bank Ltd.
+NSE: Financial Services,HDFCLIFE,583.15,-3.02,4.28,Long,32,563.67,3.34,-24.76,0.85,-4.0,8.3,HDFC Life Insurance Company Ltd.
 NSE: Capital Goods,HEGAM,323.25,24.97,38.79,Long,38,304.06,5.94,-56.27,1.66,-8.7,47.5,HEG Advanced Materials Ltd.
 NSE: Telecommunication,HFCL,173.83,2.28,-21.37,Short,37,198.73,-14.32,-36.07,1.18,-11.3,-10.1,HFCL Ltd.
 NSE: Consumer Durables,HAVELLS,1017.7,-14.94,-6.54,Short,10,1104.74,-8.55,-31.68,0.79,-2.0,-4.5,Havells India Ltd.
@@ -208,19 +209,19 @@ NSE: Oil Gas & Consumable Fuels,HINDPETRO,393.2,0.56,9.01,Long,34,367.29,6.59,-1
 NSE: Fast Moving Consumer Goods,HINDUNILVR,2125.0,-0.78,10.93,Long,35,2096.16,1.36,-12.02,1.02,1.3,9.6,Hindustan Unilever Ltd.
 NSE: Metals & Mining,HINDZINC,534.4,2.83,-9.5,Short,25,566.99,-6.1,-25.17,0.82,-11.8,2.3,Hindustan Zinc Ltd.
 NSE: Capital Goods,POWERINDIA,30700.0,3.12,-2.28,Long,28,29133.43,5.1,-20.13,0.72,-8.7,6.4,Hitachi Energy India Ltd.
-NSE: Financial Services,HOMEFIRST,963.0,-5.43,-20.58,Short,60,968.58,-0.58,-24.77,1.37,-4.1,-16.5,Home First Finance Company India Ltd.
+NSE: Financial Services,HOMEFIRST,963.0,-5.43,-20.58,Short,60,968.58,-0.58,-24.77,1.37,-4.0,-16.6,Home First Finance Company India Ltd.
 NSE: Fast Moving Consumer Goods,HONASA,575.35,7.25,21.47,Long,54,514.72,10.54,-0.17,1.34,1.3,20.2,Honasa Consumer Ltd.
 NSE: Capital Goods,HONAUT,27805.0,-4.96,-18.28,Short,88,29697.58,-6.81,-30.67,0.84,-8.7,-9.6,Honeywell Automation India Ltd.
-NSE: Financial Services,HUDCO,146.54,-5.68,-14.32,Short,16,158.41,-8.1,-35.41,0.86,-4.1,-10.2,Housing & Urban Development Corporation Ltd.
+NSE: Financial Services,HUDCO,146.54,-5.68,-14.32,Short,16,158.41,-8.1,-35.41,0.86,-4.0,-10.3,Housing & Urban Development Corporation Ltd.
 NSE: Automobile and Auto Components,HYUNDAI,1825.9,-13.55,-13.09,Short,19,1965.54,-7.65,-21.96,0.94,3.6,-16.7,Hyundai Motor India Ltd.
-NSE: Financial Services,ICICIBANK,1630.0,-0.61,21.68,Long,53,1574.15,3.43,-3.27,0.8,-4.1,25.8,ICICI Bank Ltd.
-NSE: Financial Services,ICICILIFE,447.25,-5.64,-8.1,Short,2,483.91,-8.2,-34.81,0.7,-4.1,-4.0,ICICI Life Insurance Ltd.
-NSE: Financial Services,ICICIGI,1662.5,-4.27,12.81,Long,29,1632.78,1.79,-16.62,0.98,-4.1,16.9,ICICI Lombard General Insurance Company Ltd.
-NSE: Financial Services,ICICIAMC,2960.0,-0.25,-5.04,Short,14,3019.9,-2.02,-15.11,0.79,-4.1,-0.9,ICICI Prudential Asset Management Company Ltd.
-NSE: Financial Services,IDBI,72.58,-6.98,-12.43,Short,42,76.6,-5.53,-37.44,0.36,-4.1,-8.3,IDBI Bank Ltd.
-NSE: Financial Services,IDFCFIRSTB,80.13,-8.39,-6.14,Short,6,86.53,-7.99,-9.94,1.02,-4.1,-2.0,IDFC First Bank Ltd.
-NSE: Financial Services,IFCI,50.02,-13.27,-34.13,Short,70,55.48,-10.92,-51.2,0.83,-4.1,-30.0,IFCI Ltd.
-NSE: Financial Services,IIFL,474.95,-22.2,-23.09,Short,16,525.13,-10.56,-31.8,0.97,-4.1,-19.0,IIFL Finance Ltd.
+NSE: Financial Services,ICICIBANK,1630.0,-0.61,21.68,Long,53,1574.15,3.43,-3.27,0.8,-4.0,25.7,ICICI Bank Ltd.
+NSE: Financial Services,ICICILIFE,447.25,-5.64,-8.1,Short,2,483.91,-8.2,-34.81,0.7,-4.0,-4.1,ICICI Life Insurance Ltd.
+NSE: Financial Services,ICICIGI,1662.5,-4.27,12.81,Long,29,1632.78,1.79,-16.62,0.98,-4.0,16.8,ICICI Lombard General Insurance Company Ltd.
+NSE: Financial Services,ICICIAMC,2960.0,-0.25,-5.04,Short,14,3019.9,-2.02,-15.11,0.79,-4.0,-1.0,ICICI Prudential Asset Management Company Ltd.
+NSE: Financial Services,IDBI,72.58,-6.98,-12.43,Short,42,76.6,-5.53,-37.44,0.36,-4.0,-8.4,IDBI Bank Ltd.
+NSE: Financial Services,IDFCFIRSTB,80.13,-8.39,-6.14,Short,6,86.53,-7.99,-9.94,1.02,-4.0,-2.1,IDFC First Bank Ltd.
+NSE: Financial Services,IFCI,50.02,-13.27,-34.13,Short,70,55.48,-10.92,-51.2,0.83,-4.0,-30.1,IFCI Ltd.
+NSE: Financial Services,IIFL,474.95,-22.2,-23.09,Short,16,525.13,-10.56,-31.8,0.97,-4.0,-19.1,IIFL Finance Ltd.
 NSE: Capital Goods,INOXINDIA,2686.8,25.71,25.92,Long,25,2372.38,11.7,-1.5,1.33,-8.7,34.6,INOX India Ltd.
 NSE: Construction,IRB,15.63,-9.86,-12.84,Short,15,16.92,-8.22,-31.05,0.79,-7.7,-5.1,IRB Infrastructure Developers Ltd.
 NSE: Construction,IRCON,106.16,-1.12,-2.69,Long,31,100.18,5.63,-39.91,0.84,-7.7,5.0,IRCON International Ltd.
@@ -229,17 +230,17 @@ NSE: Fast Moving Consumer Goods,ITC,296.5,-4.12,11.55,Long,35,289.58,2.33,-23.66
 NSE: Telecommunication,ITI,244.8,-4.97,-3.34,Long,36,231.27,5.53,-22.03,0.31,-11.3,8.0,ITI Ltd.
 NSE: Construction Materials,INDIACEM,251.25,-22.44,-26.24,Short,15,282.12,-12.29,-47.5,0.2,-8.9,-17.3,India Cements Ltd.
 NSE: Consumer Services,INDIAMART,1446.0,-4.89,-11.57,Short,123,1552.15,-7.34,-35.0,0.96,0.6,-12.2,Indiamart Intermesh Ltd.
-NSE: Financial Services,INDIANB,872.6,-6.17,3.78,Short,3,948.41,-8.69,-10.12,0.87,-4.1,7.9,Indian Bank
-NSE: Financial Services,IEX,107.18,-3.44,-5.07,Long,34,106.86,0.3,-28.81,0.78,-4.1,-1.0,Indian Energy Exchange Ltd.
+NSE: Financial Services,INDIANB,872.6,-6.17,3.78,Short,3,948.41,-8.69,-10.12,0.87,-4.0,7.8,Indian Bank
+NSE: Financial Services,IEX,107.18,-3.44,-5.07,Long,34,106.86,0.3,-28.81,0.78,-4.0,-1.1,Indian Energy Exchange Ltd.
 NSE: Consumer Services,INDHOTEL,880.0,-2.64,19.52,Long,173,857.17,2.59,-4.45,0.67,0.6,18.9,Indian Hotels Co. Ltd.
 NSE: Oil Gas & Consumable Fuels,IOC,146.69,-0.74,6.45,Long,36,139.05,5.21,-20.06,0.91,-0.8,7.2,Indian Oil Corporation Ltd.
-NSE: Financial Services,IOB,27.79,-10.53,-12.94,Short,3,30.3,-9.05,-25.36,1.03,-4.1,-8.8,Indian Overseas Bank
+NSE: Financial Services,IOB,27.79,-10.53,-12.94,Short,3,30.3,-9.05,-25.36,1.03,-4.0,-8.9,Indian Overseas Bank
 NSE: Consumer Services,IRCTC,425.35,-3.73,-9.43,Short,42,451.87,-6.23,-39.31,0.83,0.6,-10.0,Indian Railway Catering And Tourism Corporation Ltd.
-NSE: Financial Services,IRFC,77.04,-4.95,-2.24,Short,7,81.86,-6.26,-40.86,0.81,-4.1,1.9,Indian Railway Finance Corporation Ltd.
-NSE: Financial Services,IREDA,115.05,-7.78,4.35,Short,4,122.91,-6.83,-20.6,0.67,-4.1,8.4,Indian Renewable Energy Development Agency Ltd.
+NSE: Financial Services,IRFC,77.04,-4.95,-2.24,Short,7,81.86,-6.26,-40.86,0.81,-4.0,1.8,Indian Railway Finance Corporation Ltd.
+NSE: Financial Services,IREDA,115.05,-7.78,4.35,Short,4,122.91,-6.83,-20.6,0.67,-4.0,8.4,Indian Renewable Energy Development Agency Ltd.
 NSE: Oil Gas & Consumable Fuels,IGL,145.91,-2.51,0.51,Long,30,140.38,3.79,-23.35,0.82,-0.8,1.3,Indraprastha Gas Ltd.
 NSE: Telecommunication,INDUSTOWER,362.15,-5.15,-5.22,Short,0,389.41,-7.53,-21.34,0.76,-11.3,6.1,Indus Towers Ltd.
-NSE: Financial Services,INDUSINDBK,1015.2,4.26,6.3,Long,33,923.8,9.0,-5.06,0.91,-4.1,10.4,IndusInd Bank Ltd.
+NSE: Financial Services,INDUSINDBK,1015.2,4.26,6.3,Long,33,923.8,9.0,-5.06,0.91,-4.0,10.3,IndusInd Bank Ltd.
 NSE: Consumer Services,NAUKRI,1188.2,-2.61,-8.66,Long,11,1171.59,1.4,-13.59,0.87,0.6,-9.3,Info Edge (India) Ltd.
 NSE: Information Technology,INFY,1083.5,-4.12,7.67,Short,6,1190.23,-9.85,-32.99,0.83,5.8,1.9,Infosys Ltd.
 NSE: Capital Goods,INOXWIND,52.83,0.9,-32.18,Short,25,54.53,-3.21,-58.74,1.06,-8.7,-23.5,Inox Wind Ltd.
@@ -251,18 +252,18 @@ NSE: Healthcare,IPCALAB,1792.4,-2.08,-10.04,Short,46,1898.56,-5.92,-10.81,1.21,9
 NSE: Construction Materials,JKCEMENT,4989.5,-10.26,-2.24,Short,9,5315.27,-6.53,-16.21,0.7,-8.9,6.7,J.K. Cement Ltd.
 NSE: Automobile and Auto Components,JBMA,480.45,2.31,-19.0,Long,1,416.62,13.29,-33.92,1.97,3.6,-22.6,JBM Auto Ltd.
 NSE: Automobile and Auto Components,JKTYRE,336.0,-8.33,-3.03,Short,4,369.72,-10.03,-43.89,0.87,3.6,-6.6,JK Tyre & Industries Ltd.
-NSE: Financial Services,JMFINANCIL,106.97,-2.46,-14.05,Short,67,115.29,-7.77,-26.56,1.02,-4.1,-10.0,JM Financial Ltd.
+NSE: Financial Services,JMFINANCIL,106.97,-2.46,-14.05,Short,67,115.29,-7.77,-26.56,1.02,-4.0,-10.0,JM Financial Ltd.
 NSE: Construction Materials,JSWCEMENT,122.28,-3.63,4.78,Long,36,119.79,2.03,-14.06,1.31,-8.9,13.7,JSW Cement Ltd.
 NSE: Power,JSWENERGY,475.1,-2.2,-8.28,Short,0,518.96,-9.23,-20.82,1.0,-10.6,2.3,JSW Energy Ltd.
 NSE: Services,JSWINFRA,322.8,-9.74,-12.19,Short,10,354.6,-9.85,-12.19,1.15,-2.9,-9.3,JSW Infrastructure Ltd.
 NSE: Metals & Mining,JSWSTEEL,1309.4,0.53,3.35,Long,41,1270.59,2.96,-3.62,0.86,-11.8,15.2,JSW Steel Ltd.
 NSE: Metals & Mining,JAINREC,291.0,3.98,-0.09,Short,151,300.0,-3.09,-49.08,1.2,-11.8,11.7,Jain Resource Recycling Ltd.
 NSE: Power,JPPOWER,10.92,-16.32,-32.47,Short,80,12.07,-10.55,-52.25,0.75,-10.6,-21.9,Jaiprakash Power Ventures Ltd.
-NSE: Financial Services,J&KBANK,137.68,-11.36,-5.66,Short,12,151.05,-9.71,-28.53,0.82,-4.1,-1.6,Jammu & Kashmir Bank Ltd.
+NSE: Financial Services,J&KBANK,137.68,-11.36,-5.66,Short,12,151.05,-9.71,-28.53,0.82,-4.0,-1.7,Jammu & Kashmir Bank Ltd.
 NSE: Capital Goods,JINDALSAW,228.98,-5.99,-20.06,Short,43,249.71,-9.05,-27.88,0.47,-8.7,-11.4,Jindal Saw Ltd.
 NSE: Metals & Mining,JSL,699.95,-1.32,-5.85,Short,52,735.48,-5.08,-18.7,0.75,-11.8,6.0,Jindal Stainless Ltd.
-NSE: Metals & Mining,JINDALSTEL,1086.7,-1.66,-4.76,Long,34,1077.16,0.88,-15.53,0.73,-11.8,7.0,Jindal Steel Ltd.
-NSE: Financial Services,JIOFIN,203.1,-8.86,-11.96,Short,12,215.68,-6.19,-32.92,0.82,-4.1,-7.9,Jio Financial Services Ltd.
+NSE: Metals & Mining,JINDALSTEL,1086.7,-1.66,-4.76,Long,34,1077.16,0.88,-15.53,0.72,-11.8,7.0,Jindal Steel Ltd.
+NSE: Financial Services,JIOFIN,203.1,-8.86,-11.96,Short,12,215.68,-6.19,-32.92,0.82,-4.0,-8.0,Jio Financial Services Ltd.
 NSE: Consumer Services,JUBLFOOD,412.45,-4.04,-16.02,Short,13,440.0,-6.68,-27.24,0.99,0.6,-16.6,Jubilant Foodworks Ltd.
 NSE: Chemicals,JUBLINGREA,662.4,19.93,7.25,Long,0,572.26,13.61,-12.98,1.89,-4.7,12.0,Jubilant Ingrevia Ltd.
 NSE: Capital Goods,JWL,195.94,-11.92,-14.3,Short,7,218.21,-11.37,-43.62,0.57,-8.7,-5.6,Jupiter Wagons Ltd.
@@ -274,25 +275,25 @@ NSE: Capital Goods,KSB,606.35,-6.05,-26.07,Short,47,653.53,-7.78,-39.07,0.6,-8.7
 NSE: Consumer Durables,KAJARIACER,1119.2,-7.2,-4.41,Short,10,1201.24,-7.33,-10.4,0.75,-2.0,-2.4,Kajaria Ceramics Ltd.
 NSE: Construction,KPIL,1314.1,0.32,-6.14,Short,44,1397.13,-6.32,-9.89,0.95,-7.7,1.6,Kalpataru Projects International Ltd.
 NSE: Consumer Durables,KALYANKJIL,717.3,12.72,23.01,Long,33,639.17,10.89,-1.17,0.88,-2.0,25.0,Kalyan Jewellers India Ltd.
-NSE: Financial Services,KARURVYSYA,308.4,-18.57,-3.67,Short,18,346.28,-12.28,-21.63,1.16,-4.1,0.4,Karur Vysya Bank Ltd.
+NSE: Financial Services,KARURVYSYA,308.4,-18.57,-3.67,Short,18,346.28,-12.28,-21.63,1.16,-4.0,0.3,Karur Vysya Bank Ltd.
 NSE: Capital Goods,KAYNES,2709.0,0.41,-21.59,Short,77,2845.92,-5.05,-39.9,0.91,-8.7,-12.9,Kaynes Technology India Ltd.
 NSE: Construction,KEC,309.85,4.1,-20.87,Long,10,283.18,8.61,-58.36,1.34,-7.7,-13.2,Kec International Ltd.
-NSE: Financial Services,KFINTECH,964.35,3.25,7.39,Long,34,915.14,5.1,-11.29,0.84,-4.1,11.5,Kfin Technologies Ltd.
+NSE: Financial Services,KFINTECH,964.35,3.25,7.39,Long,34,915.14,5.1,-11.29,0.84,-4.0,11.4,Kfin Technologies Ltd.
 NSE: Capital Goods,KIRLOSBROS,1606.4,2.8,-9.51,Long,36,1513.49,5.78,-22.22,0.53,-8.7,-0.8,Kirloskar Brothers Ltd.
 NSE: Capital Goods,KIRLOSENG,1633.8,-4.49,-24.54,Short,45,1776.39,-8.73,-36.13,0.95,-8.7,-15.8,Kirloskar Oil Eng Ltd.
-NSE: Financial Services,KOTAKBANK,510.0,0.2,23.59,Long,54,488.89,4.14,-3.76,0.79,-4.1,27.7,Kotak Mahindra Bank Ltd.
+NSE: Financial Services,KOTAKBANK,510.0,0.2,23.59,Long,54,488.89,4.14,-3.76,0.79,-4.0,27.6,Kotak Mahindra Bank Ltd.
 NSE: Healthcare,KIMS,746.4,-5.39,-5.5,Long,35,728.16,2.44,-12.26,0.64,9.1,-14.6,Krishna Institute of Medical Sciences Ltd.
-NSE: Financial Services,LTF,262.05,-7.71,-14.05,Short,1,280.88,-7.19,-21.92,0.78,-4.1,-10.0,L&T Finance Ltd.
+NSE: Financial Services,LTF,262.05,-7.71,-14.05,Short,1,280.88,-7.19,-21.92,0.78,-4.0,-10.0,L&T Finance Ltd.
 NSE: Information Technology,LTTS,4543.8,8.76,38.65,Long,49,4323.74,4.84,-3.52,0.36,5.8,32.8,L&T Technology Services Ltd.
 NSE: Consumer Durables,LGEINDIA,1658.6,-8.79,-0.31,Short,3,1799.11,-8.47,-8.79,0.72,-2.0,1.7,LG Electronics India Ltd.
-NSE: Financial Services,LICHSGFIN,572.0,-4.35,1.24,Short,5,591.21,-3.36,-8.11,0.99,-4.1,5.3,LIC Housing Finance Ltd.
+NSE: Financial Services,LICHSGFIN,572.0,-4.35,1.24,Short,5,591.21,-3.36,-8.11,0.99,-4.0,5.2,LIC Housing Finance Ltd.
 NSE: Fast Moving Consumer Goods,LTFOODS,410.25,-3.04,-2.63,Long,32,401.87,2.04,-10.41,0.4,1.3,-3.9,LT Foods Ltd.
 NSE: Information Technology,LTM,4108.0,-3.79,-0.63,Short,0,4497.88,-9.49,-34.64,1.01,5.8,-6.4,LTM Ltd.
 NSE: Construction,LT,4220.0,1.54,9.15,Long,37,4105.46,2.71,-3.55,0.86,-7.7,16.8,Larsen & Toubro Ltd.
 NSE: Healthcare,LAURUSLABS,2916.0,18.54,45.39,Long,177,2639.9,9.47,0.0,0.94,9.1,36.3,Laurus Labs Ltd.
 NSE: Consumer Services,LEMONTREE,112.8,-9.62,4.92,Short,3,122.96,-9.01,-31.09,0.65,0.6,4.3,Lemon Tree Hotels Ltd.
 NSE: Consumer Services,LENSKART,712.3,-1.14,3.02,Long,39,678.18,4.79,-4.31,1.07,0.6,2.4,Lenskart Solutions Ltd.
-NSE: Financial Services,LICI,401.5,-1.68,-0.75,Long,34,392.71,2.19,-9.38,1.18,-4.1,3.4,Life Insurance Corporation of India
+NSE: Financial Services,LICI,401.5,-1.68,-0.75,Long,34,392.71,2.19,-9.38,1.18,-4.0,3.2,Life Insurance Corporation of India
 NSE: Chemicals,LINDEINDIA,6126.5,-11.85,-3.06,Short,6,6610.9,-7.91,-21.8,0.5,-4.7,1.6,Linde India Ltd.
 NSE: Metals & Mining,LLOYDSME,1562.8,-2.69,-15.86,Short,91,1652.03,-5.71,-25.62,1.1,-11.8,-4.1,Lloyds Metals And Energy Ltd.
 NSE: Realty,LODHA,1187.0,-1.25,3.76,Long,34,1150.74,3.05,-9.51,1.13,0.5,3.3,Lodha Developers Ltd.
@@ -301,23 +302,23 @@ NSE: Services,MMTC,51.33,0.84,-13.98,Short,67,52.71,-2.69,-32.49,1.46,-2.9,-11.1
 NSE: Automobile and Auto Components,MRF,130485.0,1.36,4.58,Long,33,125963.13,3.47,-15.06,1.03,3.6,1.0,MRF Ltd.
 NSE: Capital Goods,MTARTECH,7366.5,30.46,2.65,Long,17,6618.66,10.15,-12.04,1.21,-8.7,11.4,MTAR Technologies Ltd.
 NSE: Oil Gas & Consumable Fuels,MGL,1117.6,4.26,4.71,Short,12,1128.27,-0.95,-8.82,0.76,-0.8,5.5,Mahanagar Gas Ltd.
-NSE: Financial Services,M&MFIN,255.3,-12.7,-27.55,Short,68,275.41,-7.88,-38.08,0.56,-4.1,-23.5,Mahindra & Mahindra Financial Services Ltd.
+NSE: Financial Services,M&MFIN,255.3,-12.7,-27.55,Short,68,275.41,-7.88,-38.08,0.56,-4.0,-23.6,Mahindra & Mahindra Financial Services Ltd.
 NSE: Automobile and Auto Components,M&M,3442.0,-1.92,13.06,Long,34,3260.04,5.29,-8.53,0.73,3.6,9.5,Mahindra & Mahindra Ltd.
-NSE: Financial Services,MANAPPURAM,260.0,-2.8,-18.3,Short,25,270.31,-3.97,-29.64,1.02,-4.1,-14.2,Manappuram Finance Ltd.
+NSE: Financial Services,MANAPPURAM,260.0,-2.8,-18.3,Short,25,270.31,-3.97,-29.64,1.02,-4.0,-14.3,Manappuram Finance Ltd.
 NSE: Oil Gas & Consumable Fuels,MRPL,149.14,-9.44,-7.71,Short,9,162.25,-8.79,-26.6,0.29,-0.8,-6.9,Mangalore Refinery & Petrochemicals Ltd.
 NSE: Healthcare,MANKIND,2810.0,4.66,13.31,Long,40,2667.86,5.06,-1.06,0.74,9.1,4.2,Mankind Pharma Ltd.
 NSE: Fast Moving Consumer Goods,MARICO,950.0,1.58,14.46,Long,35,899.06,5.36,-2.26,0.78,1.3,13.2,Marico Ltd.
 NSE: Automobile and Auto Components,MARUTI,13231.0,-6.82,8.54,Long,34,13035.26,1.48,-22.72,0.68,3.6,4.9,Maruti Suzuki India Ltd.
-NSE: Financial Services,MFSL,1420.0,-1.66,-8.63,Long,29,1336.62,5.87,-24.06,0.67,-4.1,-4.5,Max Financial Services Ltd.
+NSE: Financial Services,MFSL,1420.0,-1.66,-8.63,Long,29,1336.62,5.87,-24.06,0.67,-4.0,-4.6,Max Financial Services Ltd.
 NSE: Healthcare,MAXHEALTH,1095.2,1.76,3.66,Long,35,1037.2,5.3,-5.05,0.62,9.1,-5.4,Max Healthcare Institute Ltd.
 NSE: Capital Goods,MAZDOCK,1873.3,4.13,-14.76,Short,71,1962.55,-4.76,-32.05,1.04,-8.7,-6.1,Mazagoan Dock Shipbuilders Ltd.
 NSE: Consumer Services,MEESHO,266.5,5.61,10.95,Long,123,243.54,8.61,-3.0,1.23,0.6,10.4,Meesho Ltd.
 NSE: Automobile and Auto Components,MINDACORP,815.9,13.66,19.04,Long,35,736.77,9.7,-1.63,1.55,3.6,15.4,Minda Corporation Ltd.
 NSE: Automobile and Auto Components,MSUMI,42.09,-0.07,19.74,Long,38,38.96,7.44,-17.96,0.61,3.6,16.1,Motherson Sumi Wiring India Ltd.
-NSE: Financial Services,MOTILALOFS,1289.4,4.82,28.04,Long,33,1182.76,8.27,-2.07,0.96,-4.1,32.1,Motilal Oswal Financial Services Ltd.
+NSE: Financial Services,MOTILALOFS,1289.4,4.82,28.04,Long,33,1182.76,8.27,-2.07,0.96,-4.0,32.0,Motilal Oswal Financial Services Ltd.
 NSE: Information Technology,MPHASIS,2267.0,-10.5,0.09,Short,0,2564.81,-13.14,-20.78,1.23,5.8,-5.7,MphasiS Ltd.
-NSE: Financial Services,MCX,3940.0,10.52,20.76,Long,35,3715.73,5.69,-4.99,0.95,-4.1,24.9,Multi Commodity Exchange of India Ltd.
-NSE: Financial Services,MUTHOOTFIN,2472.0,-3.04,-12.7,Short,23,2631.83,-6.47,-39.07,1.05,-4.1,-8.6,Muthoot Finance Ltd.
+NSE: Financial Services,MCX,3940.0,10.52,20.76,Long,35,3715.73,5.69,-4.99,0.95,-4.0,24.8,Multi Commodity Exchange of India Ltd.
+NSE: Financial Services,MUTHOOTFIN,2472.0,-3.04,-12.7,Short,23,2631.83,-6.47,-39.07,1.05,-4.0,-8.7,Muthoot Finance Ltd.
 NSE: Healthcare,NATCOPHARM,863.25,7.79,6.95,Long,8,789.74,8.52,-28.19,1.13,9.1,-2.1,NATCO Pharma Ltd.
 NSE: Construction,NBCC,72.26,-4.85,-11.5,Short,6,76.31,-5.6,-40.43,0.81,-7.7,-3.8,NBCC (India) Ltd.
 NSE: Construction,NCC,112.81,-12.67,-16.07,Short,9,122.26,-8.38,-32.7,0.98,-7.7,-8.4,NCC Ltd.
@@ -334,22 +335,22 @@ NSE: Chemicals,NAVINFLUOR,12005.0,20.58,42.4,Long,39,11014.32,8.25,-0.7,0.88,-4.
 NSE: Fast Moving Consumer Goods,NESTLEIND,1281.5,-5.67,-6.04,Long,32,1239.02,3.31,-16.79,0.67,1.3,-7.3,Nestle India Ltd.
 NSE: Information Technology,NETWEB,4275.6,6.6,-11.24,Long,15,4088.08,4.39,-23.66,0.57,5.8,-17.0,Netweb Technologies India Ltd.
 NSE: Healthcare,NEULANDLAB,23675.0,12.91,4.99,Long,29,21706.8,8.31,-1.33,0.87,9.1,-4.1,Neuland Laboratories Ltd.
-NSE: Financial Services,NAM-INDIA,972.0,-5.63,-15.28,Short,17,1071.75,-10.26,-21.51,0.97,-4.1,-11.2,Nippon Life India Asset Management Ltd.
-NSE: Financial Services,NUVAMA,1748.6,-2.61,4.35,Long,55,1663.43,4.87,-11.69,0.85,-4.1,8.4,Nuvama Wealth Management Ltd.
+NSE: Financial Services,NAM-INDIA,972.0,-5.63,-15.28,Short,17,1071.75,-10.26,-21.51,0.97,-4.0,-11.3,Nippon Life India Asset Management Ltd.
+NSE: Financial Services,NUVAMA,1748.6,-2.61,4.35,Long,55,1663.43,4.87,-11.69,0.85,-4.0,8.4,Nuvama Wealth Management Ltd.
 NSE: Construction Materials,NUVOCO,327.7,-9.81,-3.29,Short,7,362.92,-10.75,-13.13,0.41,-8.9,5.6,Nuvoco Vistas Corporation Ltd.
 NSE: Realty,OBEROIRLTY,1760.0,-5.81,-4.52,Short,3,1939.66,-10.21,-11.38,1.08,0.5,-5.0,Oberoi Realty Ltd.
 NSE: Oil Gas & Consumable Fuels,ONGC,216.54,-2.46,-5.06,Short,6,224.64,-3.74,-25.3,0.86,-0.8,-4.3,Oil & Natural Gas Corporation Ltd.
 NSE: Oil Gas & Consumable Fuels,OIL,416.3,-2.05,-9.41,Short,63,442.3,-6.24,-18.21,0.85,-0.8,-8.6,Oil India Ltd.
 NSE: Automobile and Auto Components,OLAELEC,28.56,-9.99,-24.4,Long,14,28.18,1.34,-39.67,1.42,3.6,-28.0,Ola Electric Mobility Ltd.
 NSE: Automobile and Auto Components,OLECTRA,969.35,-0.74,-20.36,Long,1,860.58,11.22,-36.93,1.76,3.6,-24.0,Olectra Greentech Ltd.
-NSE: Financial Services,PAYTM,1611.0,-6.28,-11.21,Short,24,1770.98,-9.93,-16.95,0.97,-4.1,-7.1,One 97 Communications Ltd.
+NSE: Financial Services,PAYTM,1611.0,-6.28,-11.21,Short,24,1770.98,-9.93,-16.95,0.97,-4.0,-7.2,One 97 Communications Ltd.
 NSE: Healthcare,ONESOURCE,1325.3,-17.3,-16.54,Short,14,1499.86,-13.17,-29.03,0.65,9.1,-25.6,Onesource Specialty Pharma Ltd.
 NSE: Information Technology,OFSS,9350.0,0.81,-14.91,Short,64,10004.46,-7.0,-25.44,0.81,5.8,-20.7,Oracle Financial Services Software Ltd.
-NSE: Financial Services,POLICYBZR,1226.6,9.15,-32.04,Long,28,1098.06,10.48,-35.99,0.84,-4.1,-27.9,PB Fintech Ltd.
+NSE: Financial Services,POLICYBZR,1226.6,9.15,-32.04,Long,28,1098.06,10.48,-35.99,0.84,-4.0,-28.0,PB Fintech Ltd.
 NSE: Chemicals,PCBL,244.8,-6.94,-29.6,Short,51,267.08,-9.1,-32.13,1.16,-4.7,-24.9,PCBL Chemical Ltd.
 NSE: Consumer Durables,PGEL,539.3,-7.65,3.67,Long,39,528.09,2.08,-14.44,0.73,-2.0,5.7,PG Electroplast Ltd.
 NSE: Chemicals,PIIND,1278.0,-18.91,-46.97,Short,91,1451.97,-13.61,-60.92,1.51,-4.7,-42.3,PI Industries Ltd.
-NSE: Financial Services,PNBHOUSING,1087.0,-8.14,-3.43,Short,2,1165.64,-7.23,-11.25,0.79,-4.1,0.7,PNB Housing Finance Ltd.
+NSE: Financial Services,PNBHOUSING,1087.0,-8.14,-3.43,Short,2,1165.64,-7.23,-11.25,0.79,-4.0,0.6,PNB Housing Finance Ltd.
 NSE: Capital Goods,PTCIL,25465.0,4.45,15.07,Long,2,23642.83,7.16,-7.82,1.44,-8.7,23.8,PTC Industries Ltd.
 NSE: Media Entertainment & Publication,PVRINOX,1617.6,-5.36,21.19,Long,50,1548.5,4.27,-7.04,0.83,-5.3,26.5,PVR INOX Ltd.
 NSE: Textiles,PAGEIND,29500.0,-4.24,-20.21,Short,29,31320.72,-6.17,-31.65,0.75,1.2,-21.4,Page Industries Ltd.
@@ -360,22 +361,22 @@ NSE: Oil Gas & Consumable Fuels,PETRONET,339.9,3.94,23.36,Long,165,325.25,4.31,-
 NSE: Realty,PHOENIXLTD,2296.9,0.5,17.58,Long,38,2106.01,8.31,-1.49,1.21,0.5,17.1,Phoenix Mills Ltd.
 NSE: Consumer Services,PWL,143.14,5.51,4.98,Long,22,130.49,8.84,-5.44,0.92,0.6,4.4,Physicswallah Ltd.
 NSE: Chemicals,PIDILITIND,1581.0,-2.22,0.53,Long,35,1532.12,3.09,-7.08,1.0,-4.7,5.2,Pidilite Industries Ltd.
-NSE: Financial Services,PINELABS,157.84,-2.11,-20.11,Long,29,157.56,0.18,-35.03,0.52,-4.1,-16.0,Pine Labs Ltd.
-NSE: Financial Services,PIRAMALFIN,1788.8,-9.78,-18.94,Short,16,1921.63,-7.43,-22.58,1.01,-4.1,-14.8,Piramal Finance Ltd.
+NSE: Financial Services,PINELABS,157.84,-2.11,-20.11,Long,29,157.56,0.18,-35.03,0.52,-4.0,-16.1,Pine Labs Ltd.
+NSE: Financial Services,PIRAMALFIN,1788.8,-9.78,-18.94,Short,16,1921.63,-7.43,-22.58,1.01,-4.0,-14.9,Piramal Finance Ltd.
 NSE: Healthcare,PPLPHARMA,271.21,16.63,29.07,Long,39,248.83,8.25,-0.94,0.62,9.1,20.0,Piramal Pharma Ltd.
 NSE: Healthcare,POLYMED,1970.3,20.38,15.97,Long,33,1755.73,10.89,-1.55,1.67,9.1,6.9,Poly Medicure Ltd.
 NSE: Capital Goods,POLYCAB,7085.0,-3.98,-15.15,Short,117,7623.39,-7.6,-29.73,0.77,-8.7,-6.5,Polycab India Ltd.
-NSE: Financial Services,POONAWALLA,532.2,3.65,12.78,Long,37,495.16,6.96,-1.84,0.65,-4.1,16.9,Poonawalla Fincorp Ltd.
-NSE: Financial Services,PFC,304.8,-8.69,-10.76,Short,6,323.8,-6.23,-34.59,0.8,-4.1,-6.7,Power Finance Corporation Ltd.
+NSE: Financial Services,POONAWALLA,532.2,3.65,12.78,Long,37,495.16,6.96,-1.84,0.65,-4.0,16.8,Poonawalla Fincorp Ltd.
+NSE: Financial Services,PFC,304.8,-8.69,-10.76,Short,6,323.8,-6.23,-34.59,0.8,-4.0,-6.8,Power Finance Corporation Ltd.
 NSE: Power,POWERGRID,267.8,0.39,1.87,Long,37,253.23,5.44,-15.18,0.99,-10.6,12.5,Power Grid Corporation of India Ltd.
 NSE: Capital Goods,PREMIERENE,703.35,-13.73,-22.43,Short,100,786.66,-11.85,-37.01,1.55,-8.7,-13.7,Premier Energies Ltd.
 NSE: Realty,PRESTIGE,1655.7,-1.74,11.9,Short,3,1814.06,-9.56,-12.48,1.02,0.5,11.4,Prestige Estates Projects Ltd.
 NSE: Media Entertainment & Publication,PFOCUS,255.02,6.55,-28.66,Short,56,279.04,-9.42,-28.66,0.99,-5.3,-23.4,Prime Focus Ltd.
 NSE: Chemicals,PRIVISCL,4116.5,12.73,17.28,Long,23,3857.24,6.3,-1.55,1.05,-4.7,22.0,Privi Speciality Chemicals Ltd.
-NSE: Financial Services,PNB,142.49,-4.12,21.79,Long,45,139.79,1.9,-8.27,0.82,-4.1,25.9,Punjab National Bank
+NSE: Financial Services,PNB,142.49,-4.12,21.79,Long,45,139.79,1.9,-8.27,0.82,-4.0,25.8,Punjab National Bank
 NSE: Capital Goods,RRKABEL,1553.1,-13.77,-36.98,Short,46,1741.95,-12.16,-46.79,0.84,-8.7,-28.3,R R Kabel Ltd.
-NSE: Financial Services,RBLBANK,415.5,6.42,-1.82,Long,30,382.15,8.03,-2.92,0.97,-4.1,2.3,RBL Bank Ltd.
-NSE: Financial Services,RECLTD,279.85,-6.4,-7.78,Short,7,295.49,-5.59,-24.94,0.7,-4.1,-3.7,REC Ltd.
+NSE: Financial Services,RBLBANK,415.5,6.42,-1.82,Long,30,382.15,8.03,-2.92,0.97,-4.0,2.2,RBL Bank Ltd.
+NSE: Financial Services,RECLTD,279.85,-6.4,-7.78,Short,7,295.49,-5.59,-24.94,0.7,-4.0,-3.8,REC Ltd.
 NSE: Capital Goods,RHIM,343.7,-0.84,-9.36,Short,43,372.23,-8.3,-28.46,0.98,-8.7,-0.7,RHI MAGNESITA INDIA LTD.
 NSE: Construction,RITES,178.68,-3.7,-11.38,Short,37,189.36,-5.98,-26.59,0.43,-7.7,-3.7,RITES Ltd.
 NSE: Fast Moving Consumer Goods,RADICO,4235.0,-9.87,-4.81,Short,4,4641.12,-9.59,-11.93,1.04,1.3,-6.1,Radico Khaitan Ltd
@@ -387,14 +388,14 @@ NSE: Services,REDINGTON,310.65,-4.34,-24.3,Short,44,341.18,-9.83,-24.74,0.81,-2.
 NSE: Oil Gas & Consumable Fuels,RELIANCE,1228.8,-10.56,-0.94,Short,10,1297.59,-5.6,-22.47,0.86,-0.8,-0.1,Reliance Industries Ltd.
 NSE: Power,RPOWER,15.28,-10.8,-26.85,Short,11,16.94,-10.84,-60.37,0.67,-10.6,-16.2,Reliance Power Ltd.
 NSE: Healthcare,RUBICON,2098.7,22.62,25.58,Long,37,1966.17,6.31,-4.21,1.05,9.1,16.5,Rubicon Research Ltd.
-NSE: Financial Services,SBICARD,537.9,-8.68,-15.28,Short,2,573.13,-6.55,-40.13,1.11,-4.1,-11.2,SBI Cards and Payment Services Ltd.
-NSE: Financial Services,SBILIFE,1739.5,-4.63,-0.96,Short,8,1857.85,-6.8,-17.43,0.82,-4.1,3.1,SBI Life Insurance Company Ltd.
+NSE: Financial Services,SBICARD,537.9,-8.68,-15.28,Short,2,573.13,-6.55,-40.13,1.11,-4.0,-11.3,SBI Cards and Payment Services Ltd.
+NSE: Financial Services,SBILIFE,1739.5,-4.63,-0.96,Short,8,1857.85,-6.8,-17.43,0.82,-4.0,3.0,SBI Life Insurance Company Ltd.
 NSE: Power,SJVN,62.2,12.17,-1.44,Long,2,58.35,6.19,-27.55,1.88,-10.6,9.2,SJVN Ltd.
 NSE: Automobile and Auto Components,SHRIPISTON,4530.1,6.62,0.39,Long,7,4131.54,8.8,-4.61,1.57,3.6,-3.2,SPR Auto Technologies Ltd.
 NSE: Chemicals,SRF,2430.9,-3.38,-4.23,Short,1,2681.32,-10.3,-21.59,1.12,-4.7,0.5,SRF Ltd.
 NSE: Information Technology,SAGILITY,40.68,-11.31,-10.51,Short,1,45.33,-11.44,-24.01,0.51,5.8,-16.3,Sagility Ltd.
 NSE: Healthcare,SAILIFE,2250.6,25.08,40.62,Long,37,2005.05,10.91,0.0,0.69,9.1,31.5,Sai Life Sciences Ltd.
-NSE: Financial Services,SAMMAANCAP,117.97,-4.61,-17.13,Long,8,116.9,0.91,-35.98,1.3,-4.1,-13.0,Sammaan Capital Ltd.
+NSE: Financial Services,SAMMAANCAP,117.97,-4.61,-17.13,Long,8,116.9,0.91,-35.98,1.3,-4.0,-13.1,Sammaan Capital Ltd.
 NSE: Automobile and Auto Components,MOTHERSON,164.0,-1.36,1.38,Long,33,153.92,6.14,-5.16,1.17,3.6,-2.2,Samvardhana Motherson International Ltd.
 NSE: Automobile and Auto Components,SANSERA,5393.2,14.54,17.59,Long,31,4905.26,9.05,-0.37,1.07,3.6,14.0,Sansera Engineering Ltd.
 NSE: Metals & Mining,SARDAEN,450.4,-5.53,-10.52,Long,21,431.82,4.13,-26.21,0.73,-11.8,1.3,Sarda Energy and Minerals Ltd.
@@ -402,7 +403,7 @@ NSE: Automobile and Auto Components,SCHAEFFLER,3691.7,2.52,-8.94,Long,17,3507.0,
 NSE: Capital Goods,SCHNEIDER,1044.1,2.61,-14.01,Short,4,1156.21,-10.74,-30.44,0.95,-8.7,-5.3,Schneider Electric Infrastructure Ltd.
 NSE: Services,SCI,217.72,-14.21,-21.38,Long,2,202.57,6.96,-35.67,1.72,-2.9,-18.5,Shipping Corporation of India Ltd.
 NSE: Construction Materials,SHREECEM,21995.0,-12.87,-0.92,Short,13,23756.06,-8.01,-20.79,0.89,-8.9,8.0,Shree Cement Ltd.
-NSE: Financial Services,SHRIRAMFIN,872.3,-11.88,-12.61,Short,14,942.43,-8.04,-22.95,1.3,-4.1,-8.5,Shriram Finance Ltd.
+NSE: Financial Services,SHRIRAMFIN,872.3,-11.88,-12.61,Short,14,942.43,-8.04,-22.95,1.3,-4.0,-8.6,Shriram Finance Ltd.
 NSE: Capital Goods,SHYAMMETL,1258.0,-2.64,14.98,Long,177,1245.15,1.02,-9.51,0.75,-8.7,23.7,Shyam Metalics and Energy Ltd.
 NSE: Capital Goods,ENRIN,3320.2,11.79,2.63,Long,29,3156.45,4.93,-14.25,1.02,-8.7,11.3,Siemens Energy India Ltd.
 NSE: Capital Goods,SIEMENS,3725.0,4.02,-3.45,Long,31,3593.63,3.53,-9.46,1.26,-8.7,5.2,Siemens Ltd.
@@ -410,14 +411,14 @@ NSE: Realty,SIGNATURE,814.9,-3.8,6.79,Long,29,806.89,0.98,-28.92,0.91,0.5,6.3,Si
 NSE: Realty,SOBHA,1199.0,-3.65,-2.59,Short,0,1342.42,-11.96,-23.65,0.82,0.5,-3.1,Sobha Ltd.
 NSE: Chemicals,SOLARINDS,19440.0,7.47,-2.26,Long,18,18740.24,3.6,-13.43,0.96,-4.7,2.4,Solar Industries India Ltd.
 NSE: Automobile and Auto Components,SONACOMS,973.95,10.28,20.39,Long,40,918.19,5.72,-3.09,0.74,3.6,16.8,Sona BLW Precision Forgings Ltd.
-NSE: Financial Services,STARHEALTH,639.75,12.44,17.47,Long,14,583.03,8.87,0.0,1.14,-4.1,21.6,Star Health and Allied Insurance Company Ltd.
-NSE: Financial Services,SBIN,1092.0,-4.05,10.64,Short,6,1153.18,-5.6,-9.46,0.78,-4.1,14.7,State Bank of India
+NSE: Financial Services,STARHEALTH,639.75,12.44,17.47,Long,14,583.03,8.87,0.0,1.14,-4.0,21.5,Star Health and Allied Insurance Company Ltd.
+NSE: Financial Services,SBIN,1092.0,-4.05,10.64,Short,6,1153.18,-5.6,-9.46,0.78,-4.0,14.6,State Bank of India
 NSE: Metals & Mining,SAIL,153.25,-4.87,-10.78,Short,68,164.02,-7.03,-24.65,1.23,-11.8,1.0,Steel Authority of India Ltd.
 NSE: Telecommunication,STLTECH,577.2,-0.47,-31.25,Short,47,621.08,-7.6,-43.23,0.87,-11.3,-20.0,Sterlite Technologies Ltd.
 NSE: Chemicals,SUMICHEM,346.1,4.72,-24.35,Long,4,328.35,5.13,-38.74,0.76,-4.7,-19.7,Sumitomo Chemical India Ltd.
 NSE: Healthcare,SUNPHARMA,2130.5,12.07,15.39,Long,32,2019.8,5.2,-1.86,1.17,9.1,6.3,Sun Pharmaceutical Industries Ltd.
 NSE: Media Entertainment & Publication,SUNTV,553.4,-10.2,13.62,Short,9,621.24,-12.26,-20.53,0.45,-5.3,18.9,Sun TV Network Ltd.
-NSE: Financial Services,SUNDARMFIN,4050.4,-6.19,-14.76,Long,30,3976.78,1.82,-27.05,1.16,-4.1,-10.7,Sundaram Finance Ltd.
+NSE: Financial Services,SUNDARMFIN,4050.4,-6.19,-14.76,Long,30,3976.78,1.82,-27.05,1.16,-4.0,-10.8,Sundaram Finance Ltd.
 NSE: Capital Goods,SUPREMEIND,2891.9,-8.95,-16.12,Short,41,3144.38,-8.73,-27.87,1.08,-8.7,-7.4,Supreme Industries Ltd.
 NSE: Capital Goods,SUZLON,31.0,-14.2,-27.91,Short,42,34.24,-10.44,-47.73,0.78,-8.7,-19.2,Suzlon Energy Ltd.
 NSE: Chemicals,SWANCORP,267.31,17.05,-11.71,Long,13,239.39,10.45,-43.91,1.53,-4.7,-7.0,Swan Corp Ltd.
@@ -427,13 +428,13 @@ NSE: Capital Goods,SYRMA,1683.0,17.36,-3.38,Long,13,1531.2,9.02,-5.6,0.87,-8.7,5
 NSE: Consumer Services,TBOTEK,1476.4,-4.54,-13.34,Short,43,1617.95,-9.59,-15.4,0.74,0.6,-13.9,TBO Tek Ltd.
 NSE: Capital Goods,TDPOWERSYS,621.7,5.9,-17.72,Short,44,694.86,-11.77,-24.62,0.54,-8.7,-9.0,TD Power Systems Ltd.
 NSE: Automobile and Auto Components,TVSMOTOR,4240.0,-8.03,2.42,Long,39,4234.64,0.13,-8.1,1.03,3.6,-1.2,TVS Motor Company Ltd.
-NSE: Financial Services,TATACAP,337.0,-4.15,-1.2,Long,38,326.33,3.16,-11.94,0.7,-4.1,2.9,Tata Capital Ltd.
+NSE: Financial Services,TATACAP,337.0,-4.15,-1.2,Long,38,326.33,3.16,-11.94,0.7,-4.0,2.8,Tata Capital Ltd.
 NSE: Chemicals,TATACHEM,638.2,-3.76,-5.31,Long,21,634.07,0.65,-20.58,1.02,-4.7,-0.6,Tata Chemicals Ltd.
 NSE: Telecommunication,TATACOMM,1715.2,0.16,1.35,Long,27,1681.37,1.97,-16.81,0.87,-11.3,12.6,Tata Communications Ltd.
 NSE: Information Technology,TCS,2474.9,-1.68,18.2,Long,49,2461.91,0.52,-22.35,0.79,5.8,12.4,Tata Consultancy Services Ltd.
 NSE: Fast Moving Consumer Goods,TATACONSUM,1140.0,-3.86,15.84,Long,38,1085.98,4.74,-9.55,0.75,1.3,14.5,Tata Consumer Products Ltd.
 NSE: Information Technology,TATAELXSI,3738.9,-2.11,16.11,Long,49,3598.25,3.76,-34.97,1.34,5.8,10.3,Tata Elxsi Ltd.
-NSE: Financial Services,TATAINVEST,577.2,-0.86,-15.4,Short,2,626.51,-8.54,-20.79,1.7,-4.1,-11.3,Tata Investment Corporation Ltd.
+NSE: Financial Services,TATAINVEST,577.2,-0.86,-15.4,Short,2,626.51,-8.54,-20.79,1.7,-4.0,-11.4,Tata Investment Corporation Ltd.
 NSE: Capital Goods,TMCV,401.1,-9.25,-8.86,Short,2,442.72,-10.38,-19.73,0.95,-8.7,-0.2,Tata Motors Ltd.
 NSE: Automobile and Auto Components,TMPV,249.75,-4.71,-16.76,Short,27,269.64,-7.96,-37.19,0.98,3.6,-20.4,Tata Motors Passenger Vehicles Ltd.
 NSE: Power,TATAPOWER,316.9,-1.89,-13.65,Short,22,335.8,-5.96,-30.95,0.82,-10.6,-3.1,Tata Power Co. Ltd.
@@ -446,7 +447,7 @@ NSE: Capital Goods,TEGA,1372.1,-10.52,-33.68,Short,44,1553.65,-13.23,-35.55,0.75
 NSE: Telecommunication,TEJASNET,391.5,-2.96,-24.17,Short,4,431.69,-10.26,-38.09,1.68,-11.3,-12.9,Tejas Networks Ltd.
 NSE: Automobile and Auto Components,TENNIND,456.45,2.37,-14.32,Long,11,447.75,1.91,-29.92,1.14,3.6,-17.9,Tenneco Clean Air India Ltd.
 NSE: Consumer Durables,THANGAMAYL,3423.2,-10.91,-33.13,Short,100,3806.31,-11.19,-53.17,0.87,-2.0,-31.1,Thangamayil Jewellery Ltd.
-NSE: Financial Services,NIACL,136.46,-8.64,-27.19,Short,36,149.13,-9.28,-40.98,0.4,-4.1,-23.1,The New India Assurance Company Ltd.
+NSE: Financial Services,NIACL,136.46,-8.64,-27.19,Short,36,149.13,-9.28,-40.98,0.4,-4.0,-23.2,The New India Assurance Company Ltd.
 NSE: Construction Materials,RAMCOCEM,709.25,-14.8,-19.72,Short,5,781.04,-10.12,-40.98,0.99,-8.9,-10.8,The Ramco Cements Ltd.
 NSE: Capital Goods,THERMAX,2677.7,0.54,-22.88,Short,112,2881.65,-7.62,-47.89,1.21,-8.7,-14.2,Thermax Ltd.
 NSE: Capital Goods,TIMKEN,3150.7,2.24,-0.87,Long,36,2928.91,7.04,-16.3,1.17,-8.7,7.8,Timken India Ltd.
@@ -459,12 +460,12 @@ NSE: Consumer Services,TRENT,3211.0,-3.27,15.38,Long,37,3148.99,1.93,-25.03,1.23
 NSE: Textiles,TRIDENT,24.46,6.81,6.67,Long,35,23.81,2.67,-14.7,1.67,1.2,5.5,Trident Ltd.
 NSE: Capital Goods,TRITURBINE,495.25,10.6,-10.0,Short,21,506.34,-2.24,-32.98,1.34,-8.7,-1.3,Triveni Turbine Ltd.
 NSE: Automobile and Auto Components,TIINDIA,1985.7,-10.46,-22.86,Short,3,2170.37,-9.3,-39.94,0.53,3.6,-26.5,Tube Investments of India Ltd.
-NSE: Financial Services,UCOBANK,22.6,-8.32,-4.72,Short,5,24.22,-7.17,-24.69,1.0,-4.1,-0.6,UCO Bank
+NSE: Financial Services,UCOBANK,22.6,-8.32,-4.72,Short,5,24.22,-7.17,-24.69,1.0,-4.0,-0.7,UCO Bank
 NSE: Automobile and Auto Components,UNOMINDA,1335.0,-2.91,8.89,Long,34,1318.3,1.25,-8.03,0.84,3.6,5.3,UNO Minda Ltd.
 NSE: Chemicals,UPL,484.1,-12.69,-13.54,Short,6,526.46,-8.75,-39.31,0.89,-4.7,-8.8,UPL Ltd.
-NSE: Financial Services,UTIAMC,806.25,-4.26,-12.36,Short,43,858.36,-6.46,-26.36,0.79,-4.1,-8.3,UTI Asset Management Company Ltd.
+NSE: Financial Services,UTIAMC,806.25,-4.26,-12.36,Short,43,858.36,-6.46,-26.36,0.79,-4.0,-8.4,UTI Asset Management Company Ltd.
 NSE: Construction Materials,ULTRACEMCO,11797.0,-7.84,7.25,Short,14,12536.19,-6.27,-8.83,0.91,-8.9,16.2,UltraTech Cement Ltd.
-NSE: Financial Services,UNIONBANK,196.44,-7.99,10.36,Short,6,214.81,-9.35,-10.24,0.96,-4.1,14.5,Union Bank of India
+NSE: Financial Services,UNIONBANK,196.44,-7.99,10.36,Short,6,214.81,-9.35,-10.24,0.96,-4.0,14.4,Union Bank of India
 NSE: Fast Moving Consumer Goods,UBL,1219.7,-4.3,0.37,Long,24,1217.88,0.15,-30.13,0.56,1.3,-0.9,United Breweries Ltd.
 NSE: Fast Moving Consumer Goods,UNITDSPR,1335.8,-11.79,-4.45,Short,0,1444.82,-8.16,-14.15,1.01,1.3,-5.8,United Spirits Ltd.
 NSE: Consumer Services,URBANCO,200.67,21.73,15.19,Long,35,179.28,10.66,-2.96,1.19,0.6,14.6,Urban Company Ltd.
@@ -482,7 +483,7 @@ NSE: Textiles,WELSPUNLIV,266.9,-3.5,20.49,Long,36,260.88,2.26,-8.69,0.54,1.2,19.
 NSE: Consumer Durables,WHIRLPOOL,750.4,-5.14,4.07,Short,2,806.6,-7.49,-24.25,0.44,-2.0,6.1,Whirlpool of India Ltd.
 NSE: Information Technology,WIPRO,182.13,-3.66,9.72,Short,0,199.55,-9.57,-30.7,0.69,5.8,3.9,Wipro Ltd.
 NSE: Healthcare,WOCKPHARMA,2284.8,9.95,4.55,Long,29,2197.12,3.84,-8.68,1.27,9.1,-4.6,Wockhardt Ltd.
-NSE: Financial Services,YESBANK,19.69,11.18,-15.13,Long,32,17.29,12.2,-22.72,0.79,-4.1,-11.0,Yes Bank Ltd.
+NSE: Financial Services,YESBANK,19.69,11.18,-15.13,Long,32,17.29,12.2,-22.72,0.79,-4.0,-11.1,Yes Bank Ltd.
 NSE: Automobile and Auto Components,ZFCVINDIA,1951.0,-7.96,-17.41,Short,21,2115.46,-8.43,-27.24,1.18,3.6,-21.0,ZF Commercial Vehicle Control Systems India Ltd.
 NSE: Media Entertainment & Publication,ZEEL,59.38,-11.65,-24.08,Short,3,65.99,-11.13,-47.47,0.56,-5.3,-18.8,Zee Entertainment Enterprises Ltd.
 NSE: Capital Goods,ZENTEC,1895.8,10.54,13.26,Long,47,1815.2,4.25,-7.08,1.51,-8.7,22.0,Zen Technologies Ltd.
